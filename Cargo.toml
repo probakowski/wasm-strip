@@ -1,0 +1,8 @@
+[package]
+name = "wasm-strip"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.98"
+leb128 = "0.2.5"
